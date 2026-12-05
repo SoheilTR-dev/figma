@@ -1,0 +1,22 @@
+@import url(./mobile/mobile.css) only screen and (min-width:0px);
+@import url(./desktop/desktop.css) only screen and (min-width:768px);
+
+
+
+@font-face {
+    font-family: manrop;
+    src: url(../finsweet/fonts/Manrope-VariableFont_wght.ttf);
+}
+@font-face {
+    font-family: poppnis;
+    src: url(../finsweet/fonts/Poppins-Bold.ttf);
+}
+@font-face {
+    font-family: poppnism;
+    src: url(../finsweet/fonts/Poppins-Medium.ttf);
+}
+*{
+    margin: 0;
+    padding: 0;
+    
+}
