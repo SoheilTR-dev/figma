@@ -309,13 +309,12 @@ right: 0;
             grid-template-columns: 1fr 0.8fr;
             gap: 10px;
             .bigimg{
-                width: 440px;
+                width: 380px;
                 position: relative;
                 overflow: hidden;
-                
                 .color{
                     width: 50%;
-                    height: 62.5%;
+                    height: 54%;
                     position: absolute;
                     top: 0;
                     left: -100%;

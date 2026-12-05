@@ -37,6 +37,7 @@ header{
                 text-decoration: none;
                 transition: 0.3s;
                 text-wrap: nowrap;
+                
                 &:hover{
                     color: white;
                 }
@@ -179,10 +180,13 @@ header{
             h1{
                 font-size: 48px;
                 color: #282938;
+                font-family: poppnism;
+
             }
             p{
                 width: 90%;
                 font-size: 16px;
+                font-family: poppnism;
                 color: #282938;
             }
             a{
@@ -191,6 +195,8 @@ header{
                 display: flex;
                 gap: 10px;
                 align-items: center;
+                font-family: poppnism;
+
             }
         }
         .items{
@@ -253,12 +259,16 @@ header{
                 color: #282938;
                 position: relative;
                 top: -20px;
+                font-family: poppnism;
+
                 
             }
             h6{
                 width: 120px;
                 position: relative;
                 top: 0;
+                font-family: poppnism;
+
             }
 
         }
@@ -296,6 +306,8 @@ header{
                 position: relative;
                 top: 20px;
                 cursor: pointer;
+                font-family: poppnism;
+
                 }
                 p{
                     width: 90%;
@@ -304,6 +316,8 @@ header{
                 position: relative;
                 top: 20px;
                 cursor: pointer;
+                font-family: poppnism;
+
             }
             a{
                 width: 90%;
@@ -317,6 +331,8 @@ header{
                 position: relative;
                 top: 20px;
                 cursor: pointer;
+                font-family: poppnism;
+
             }
                 }
                 img{
