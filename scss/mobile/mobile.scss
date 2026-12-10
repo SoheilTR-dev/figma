@@ -151,15 +151,16 @@ right: 0;
             gap: 30px;
 
             .bold{
-            width: 350px;
+            width: 100%;
             height: 222px;
-            font-size: 45px;
+            font-size: 30px;
             line-height: 74px;
             font-family: poppnism;
             color: white;
+            
         }
         .light{
-            width: 350px;
+            width: 100%;
             font-family: Poppnism;
             font-size: 14px;
             line-height: 28px;
@@ -174,14 +175,14 @@ right: 0;
             align-items: center;
             gap: 30px;
             .view{
-                width: 150px;
+                width: 100px;
                 height: 50px;
                 border-radius: 40px;
                 background-color: #FCD980;
                 font-family: manrop;
                 text-decoration: none;
                 color: black;
-                font-size: 18px;
+                font-size: 12px;
                 display: flex;
                 justify-content: center;
                 align-items: center;
@@ -189,7 +190,7 @@ right: 0;
                 
             }
             .view2{
-                width: 200px;
+                width: 150px;
                 height: 64px;
                 font-family: poppnism;
                 text-decoration: none;
@@ -211,8 +212,9 @@ right: 0;
             display: flex;
             justify-content: center;
             align-items: center;
+            padding: 2% 5%;
             img{
-                width: 300px;
+                width: 100%;
             }
          }
         
@@ -229,7 +231,7 @@ right: 0;
         background-color: #f4f6fc;
         gap: 30px;
         .about{
-            width: 400px;
+            width: 100%;
             height: 185px;
             display: flex;
             flex-flow: column nowrap;
@@ -261,7 +263,7 @@ right: 0;
             justify-self: center;
 
             .card{
-                width: 330px;
+                width: 100%;
                 border: none;
                 display: flex;
                 flex-flow: column nowrap;
@@ -309,7 +311,7 @@ right: 0;
             grid-template-columns: 1fr 0.8fr;
             gap: 10px;
             .bigimg{
-                width: 380px;
+                width: 100%;
                 position: relative;
                 overflow: hidden;
                 .color{
@@ -372,7 +374,7 @@ right: 0;
                 grid-template-rows: 0.8fr 1fr;
                 gap: 30px;
                 .first{
-                    width: 300px;
+                    width: 100%;
                     height: 100%;
                     position: relative;
                     overflow: hidden;
@@ -430,7 +432,7 @@ right: 0;
                     }
                 }
                 .seconed{
-                    width: 300px;
+                    width: 100%;
                     height: 60%;
                     img{
                         width: 100%;
@@ -453,12 +455,12 @@ right: 0;
         }
         .imgs{
             grid-template-columns: 1fr;
-            grid-template-rows: 500px  1fr;
+            grid-template-rows: 1fr  1fr;
             justify-items: center;
-
+            
             .smallimgs{
                 grid-template-columns: 1fr;
-                grid-template-rows: 200px 1fr;
+                grid-template-rows: 80% 1fr;
                 justify-items: center;
                 
 
