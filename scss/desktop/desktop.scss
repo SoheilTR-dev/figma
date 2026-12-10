@@ -1,5 +1,5 @@
 header{
-    width: 1500px;
+    width: 100%;
     min-height: 92px;
     background-color: #1c1e53;
     .show{
@@ -136,13 +136,13 @@ header{
          }
 
          .img2{
-            width: 100%;
+            width: 90%;
             height: 100%;
             display: flex;
             justify-content: center;
             align-items: center;
             img{
-                width: 500px;
+                width: 100%;
             }
          }
         
