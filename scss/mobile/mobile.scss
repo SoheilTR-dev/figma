@@ -218,8 +218,7 @@ right: 0;
          }
         
     }
-}
-.work{
+    .work{
         width: 100%;
         min-height: 660px;
         display: grid;
@@ -469,6 +468,72 @@ right: 0;
             }
             
         }
+        
+        
         }
-
+        .features{
+        width: 100%;
+        min-height: 1190px;
+        background-color: #f4f6fc;
+        display: flex;
+        flex-flow: column nowrap;
+        justify-content: center;
+        align-items: center;
+        padding: 20px 40px;
+        box-sizing: border-box;
+        .headerfeature{
+            width:280px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-flow: column nowrap;
+            text-align: center;
+            h1{
+                font-size: 14px;
+            }
+            h6{
+                font-size: 8px;
+            }
+        }
+        .cards{
+            width: 100%;
+            height: 90%;
+            display: grid;
+            grid-template-columns: 1fr;
+            grid-template-rows: 200px 200px 200px 200px 200px 200px;
+            justify-items: center;
+            align-items: center;
+            gap: 10px;
+            .c1,.c2,.c3,.c4,.c5,.c6{
+                width: 280px;
+                height: 200px;
+                background-color: #ffffff;
+                display: flex;
+                flex-flow: column nowrap;
+                justify-content: center;
+                padding: 30px;
+                box-sizing: border-box;
+                gap: 10px;
+                .logo2{
+                    width: 10px;
+                    height: 10px;
+                    margin-bottom: 10px;
+                    img{
+                        width: 100%;
+                    }
+                }
+                h4{
+                    font-family: poppnism;
+                    font-size: 14px;
+                }
+                p{
+                    color: grey;
+                    font-family: poppnism;
+                    font-size: 10px;
+                }
+            }
+        }
+        
+    }
     
+}
