@@ -260,7 +260,6 @@ header{
                 position: relative;
                 top: -20px;
                 font-family: poppnism;
-
                 
             }
             h6{
@@ -284,7 +283,9 @@ header{
                 height: 600px;
                 position: relative;
                 overflow: hidden;
-                
+                display: flex;
+                justify-content: start;
+                align-items: start ;
                 .color{
                     width: 50%;
                     height: 455px;
