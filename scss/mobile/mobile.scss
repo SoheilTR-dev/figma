@@ -558,5 +558,130 @@ right: 0;
         }
         
     }
-    
+     .test{
+        width: 100%;
+        height: 500px;
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+        grid-template-rows: 1fr;
+        justify-items:center ;
+        .heading{
+            width: 70%;
+            display: flex;
+            flex-flow: column nowrap;
+            margin-top: 100px;
+        }
+        .about2{
+            width: 100%;
+            height: 100%;
+            margin-top: 100px;
+            display: flex;
+            flex-flow: column nowrap;
+            gap: 20px;
+            .slide{
+                width: 200px;
+            
+            .mahalash{
+                width: 100%;
+                min-height: 100%;
+                display: flex;
+                flex-wrap: wrap;
+                flex-flow: wrap;
+                position: relative;
+                .swiper {
+        width: 100%;
+        height: 100px;
+
+      }
+
+      .swiper-slide {
+        width: 100%;
+        text-align: center;
+        font-size: 18px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+         .rounded-circle{
+            width: 80px;
+            height: 65px;
+            img{
+                width: 100%;
+                border-radius: 50%;
+            }
+         }
+        .container{
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-flow: column nowrap;
+            justify-content: center;
+            align-items: center;
+            h4{
+                font-family: poppnism;
+                font-size: 14px;
+            }
+            h6{
+                font-family: poppnism;
+                font-size: 10px;
+            }
+            
+        }
+      }
+
+      .swiper-slide img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .swiper-button-next{
+        position: absolute;
+        right: 30%;
+        top: 150px;
+        width: 30px;
+        height: 30px;
+        color: black;
+        padding: 5px;
+        box-sizing: border-box;
+        &:active{
+            background-color: #5239fa;
+            color: white;
+            border-radius: 50%;
+        }
+      }
+      .swiper-button-prev{
+        position: absolute;
+        left: 80px;
+        width: 30px;
+        height: 30px;
+        padding: 5px;
+        box-sizing: border-box;
+
+        top: 150px;
+        color: black;
+        &:active{
+            background-color: #5239fa;
+            color: white;
+            border-radius: 50%;
+        }
+      }
+            }
+
+        }
+        }
+
+    }
+    .test{
+            grid-template-rows: 1fr 2fr;
+            grid-template-columns: 1fr;
+            .heading{
+                text-align: center;
+            }
+            .about2{
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                text-align: center;
+            }
+        }
 }
