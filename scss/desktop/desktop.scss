@@ -539,6 +539,9 @@ header{
             flex-flow: column nowrap;
             margin-top: 100px;
             text-align: start;
+            h1{
+                font-size: 35px;
+            }
         }
         .about2{
             width: 100%;
@@ -550,6 +553,9 @@ header{
             align-items: start;
             text-align: start;
             gap: 20px;
+            h1{
+                font-size: 35px;
+            }
             .slide{
                 width: 400px;
             
