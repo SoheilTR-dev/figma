@@ -570,6 +570,12 @@ right: 0;
             display: flex;
             flex-flow: column nowrap;
             margin-top: 100px;
+            h1{
+                font-size: 35px;
+            }
+            h6{
+                font-size: 18px;
+            }
         }
         .about2{
             width: 100%;
@@ -578,6 +584,9 @@ right: 0;
             display: flex;
             flex-flow: column nowrap;
             gap: 20px;
+            h1{
+                font-size: 35px;
+            }
             .slide{
                 width: 200px;
             
