@@ -1144,7 +1144,7 @@ right: 0;
 
     .footer-main {
         width: 100%;
-        padding: 80px 8% 0;
+        padding: 80px 20px 0;
 
         .footer-container {
             width: 100%;
@@ -1297,8 +1297,7 @@ right: 0;
                 display: flex;
                 align-items: center;
                 gap: 25px;
-                flex-wrap: wrap;
-
+                flex-flow: column nowrap;
 
                 a {
                     color: #282938;
